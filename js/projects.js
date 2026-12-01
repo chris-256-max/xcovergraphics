@@ -1,5 +1,15 @@
 window.XCOVER_PROJECTS = [
   {
+    "title": "OWMA new month",
+    "category": "Social Media",
+    "image": "../assets/images/gallery/Social Media/OWMA-new month.jpg"
+  },
+  {
+    "title": "New month",
+    "category": "Social Media",
+    "image": "../assets/images/gallery/Social Media/New month.jpg"
+  },
+  {
     "title": "Mubasa Festival.jpg",
     "category": "Posters",
     "image": "../assets/images/gallery/Posters/Mubasa Festival.jpg.jpeg"
