@@ -2,7 +2,7 @@ window.XCOVER_PROJECTS = [
   {
     "title": "Beautifly Scents",
     "category": "Branding",
-    "image": "../assets/images/gallery/Branding/Beautifly Scents.jpeg"
+    "image": "../assets/images/gallery/Branding/Beautifly Scents.jpg"
   },
   {
     "title": "OWMA new month",
