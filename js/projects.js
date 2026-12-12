@@ -1,5 +1,10 @@
 window.XCOVER_PROJECTS = [
   {
+    "title": "Beautifly Scents",
+    "category": "Branding",
+    "image": "../assets/images/gallery/Branding/Beautifly Scents.jpeg"
+  },
+  {
     "title": "OWMA new month",
     "category": "Social Media",
     "image": "../assets/images/gallery/Social Media/OWMA-new month.jpg"
@@ -10,9 +15,9 @@ window.XCOVER_PROJECTS = [
     "image": "../assets/images/gallery/Social Media/New month.jpg"
   },
   {
-    "title": "Mubasa Festival.jpg",
+    "title": "Mubasa Festival",
     "category": "Posters",
-    "image": "../assets/images/gallery/Posters/Mubasa Festival.jpg.jpeg"
+    "image": "../assets/images/gallery/Posters/Mubasa Festival.jpg"
   },
   {
     "title": "HotPot Kitchen",
