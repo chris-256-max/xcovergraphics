@@ -2,11 +2,11 @@ This is a creative design studio specializing in logos, branding, posters, flyer
 
 This repository contains our official portfolio website, built using HTML, CSS, JavaScript, and Python.
 
-🌐 Live Website
+ Live Website
 
 https://xcovergraphics.pages.dev/
 
-✨ Features
+ Features
 
 - Responsive design
 - Pinterest-style project gallery
@@ -14,7 +14,7 @@ https://xcovergraphics.pages.dev/
 - Automatic gallery updates
 - WhatsApp contact integration
 
-📬 Contact
+ Contact
 
 WhatsApp: https://wa.me/256708067861
 
